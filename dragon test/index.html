@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dragon Follow Mouse (Div)</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: #111;
+      overflow: hidden;
+      cursor: none; 
+    }
+    h1{
+      color: white;
+      position: absolute;
+    }
+
+    .dragon {
+      position: absolute;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: radial-gradient(circle, gold, red);
+      box-shadow: 0 0 15px 5px rgba(255, 50, 50, 0.8);
+      pointer-events: none;
+      transition: transform 0.1s;
+    }
+
+    /* первый кружок — голова */
+    .dragon.head {
+      width: 40px;
+      height: 40px;
+      background: radial-gradient(circle, #ff0, #f00);
+      box-shadow: 0 0 20px 8px rgba(255, 200, 0, 0.9);
+      z-index: 10;
+    }
+  </style>
+</head>
+<body>
+  <h1>Creted by BKDR</h1>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
